@@ -434,3 +434,89 @@ footer p {
     }
 }
 
+
+
+/* Random Bird Fact Generator */
+
+.bird-fact-section {
+    background-color: #DAE4D8;
+    color: #284638;
+    border: 1px solid #929E83;
+    border-radius: 16px;
+    padding: 30px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.bird-fact-section h2 {
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.fact-subtitle {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.fact-box {
+    background-color: #F5F3E7;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    min-height: 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#bird-fact {
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+#fact-button {
+    background-color: #284638;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#fact-button:hover {
+    background-color: #456653;
+}
+
+#fact-button:focus-visible {
+    outline: 3px solid #284638;
+    outline-offset: 4px;
+}
+
+/* Bird Fact Generator - Mobile */
+
+@media screen and (max-width: 600px) {
+
+    .bird-fact-section {
+        padding: 20px;
+        margin: 25px auto;
+    }
+
+    .bird-fact-section h2 {
+        font-size: 24px;
+    }
+
+    #bird-fact {
+        font-size: 16px;
+    }
+
+    #fact-button {
+        width: 100%;
+    }
+
+}
